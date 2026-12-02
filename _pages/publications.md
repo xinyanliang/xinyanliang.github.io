@@ -20,7 +20,7 @@ author_profile: true
 
 [3]  Jiaqiang Zhang, Yuhua Qian, **Xinyan Liang**, Zikun Jin, and Shen Hu. Speech enhancement via diffusion models with triple-path representation and residual-based adaptive fusion. <i>IEEE Transactions on Audio, Speech and Language Processing<i> , 2027.  (<span style="color: #FF0000">SCI一区Top</span>) [[Paper]()] [Code] 
 
-[4]  Qian Guo, Hao Li, Shuai Li, Gaohui Zuo, Zhihua Cui, **Xinyan Liang***. Beyond manual design: Evolving diffusion conditions with LLMs for incomplete multi-view clustering. In: <i>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-26)<i>, 2027. (<span style="color: #FF0000">CCF-A, Oral</span>)[[Paper])] [[Code]()] 
+[4]  Qian Guo, Hao Li, Shuai Li, Gaohui Zuo, Zhihua Cui, **Xinyan Liang***. Beyond manual design: Evolving diffusion conditions with LLMs for incomplete multi-view clustering. In: <i>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)<i>, 2027. (<span style="color: #FF0000">CCF-A</span>)[[Paper])] [[Code]()] 
 
 ## 2026
 
