@@ -16,7 +16,7 @@ From 2017 to 2018, he worked as a Research Assistant at The University of Hong K
 His research interests focus on multimodal machine learning and signal processing, with particular emphasis on their applications in microwave atomic sensing. In recent years, he has led or participated in eight research projects, including key projects from JKW, sub-projects of NSFC Major Programs, NSFC Young Scientist Fund, major projects of Shanxi Province, open projects of the State Key Laboratory of Intelligent Algorithm Security, and interdisciplinary projects at the university level.
 He has published over 60 papers in leading international journals and conferences, including IEEE TPAMI, IEEE TIP, IEEE TEVC, IEEE TCSVT, IEEE TFS, IEEE SPL, PR, Chinese Physics B, ICLR, ICML, NeurIPS, AAAI, IJCAI, SIGKDD, and ICCV. His honors include the Outstanding Doctoral Dissertation Award of Shanxi Province and the “Rising Star Award” from ACM Taiyuan Chapter.
 He currently serves as a committee member of the Visual Big Data Technical Committee of the China Society of Image and Graphics (CSIG) and
-as a Associate Editor for Pattern Recognition;
+as a Associate Editor for IEEE TIP, Pattern Recognition;
 reviewer for Nature Communications, IEEE TPAMI, NeurIPS, ICML, ICLR, CVPR, and other prestigious journals and conferences.
 
 
@@ -45,6 +45,7 @@ reviewer for Nature Communications, IEEE TPAMI, NeurIPS, ICML, ICLR, CVPR, and o
 Professional Activity
 ------
 * Associate Editor:
+  * IEEE Transactions on Image Processing (CCF-A，一区TOP) 2027-至今
   * Pattern Recognition (一区TOP) 2026.04-至今
 * Guest Editor:
   * Automated Software Engineering (CCF-B) Special issues: [Intelligent Techniques for Automated Code Review and Software Quality Evaluation](https://link.springer.com/collections/jjgcbecced)2026.04-2026.10
