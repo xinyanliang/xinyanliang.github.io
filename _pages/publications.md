@@ -24,6 +24,8 @@ author_profile: true
 
 [5] Qian Guo, Jiawei Guo, Yuhua Qian, Zhihua Cui, **Xinyan Liang***. Neural architecture search with LLM-discovered fusion operators for multimodal classification. In: <i>Proceedings of the 15th International Conference on Learning Representations (ICLR27)<i>, 2027. (<span style="color: #FF0000">CCF-A</span>)[[Paper]()] [[Code]()]
 
+[6] Shen Hu, Yuhua Qian, **Xinyan Liang**. How does knowledge organization shape LLM-based scientific ideation. In: <i>Proceedings of the 15th International Conference on Learning Representations (ICLR27)<i>, 2027. (<span style="color: #FF0000">CCF-A</span>)[[Paper]()] [[Code]()]
+
 ## 2026
 
 [1] Honghong Cheng, Yuhua Qian, **Xinyan Liang**, Jiye Liang, Qingfu Zhang. Mining association patterns from neighborhood insight. <i>IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI)<i> , 2026.  (<span style="color: #FF0000">CCF-A, SCI一区Top</span>) [[Paper](https://ieeexplore.ieee.org/document/11479913)] [Code] 
