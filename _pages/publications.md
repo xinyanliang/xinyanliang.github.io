@@ -16,11 +16,13 @@ author_profile: true
 
 [1]  Li Zhang, **Xinyan Liang***, Yuhua Qian, Jinpeng Yuan, Linjie Zhang, Dong-Sheng Ding and Feng Li. Robust distributed Rydberg sensing under heterogeneous noise via evidential multi-view learning. <i>Information Fusion<i> , 2027,138:104719.  (<span style="color: #FF0000">交叉, SCI一区Top</span>) [[Paper](https://www.sciencedirect.com/science/article/pii/S1566253526005956)] [Code] 
 
-[2]  Shijie Wang, Li Zhang, Yuhua Qian, Jinpeng Yuan and **Xinyan Liang***. Uncertainty-inspired signal enhancement: A tusted method. <i>Pattern Recognition<i> , 2027.  (<span style="color: #FF0000">交叉, SCI一区Top</span>) [[Paper]()] [Code] 
+[2]  Shijie Wang, Li Zhang, Yuhua Qian, Jinpeng Yuan and **Xinyan Liang***. Uncertainty-inspired signal enhancement: A tusted method. <i>Pattern Recognition<i> , 2027,186:115470.  (<span style="color: #FF0000">交叉, SCI一区Top</span>) [[Paper](https://www.sciencedirect.com/science/article/pii/S0031320326024337)] [[Code](https://github.com/jie019/TSE)] 
 
 [3]  Jiaqiang Zhang, Yuhua Qian, **Xinyan Liang**, Zikun Jin, and Shen Hu. Speech enhancement via diffusion models with triple-path representation and residual-based adaptive fusion. <i>IEEE Transactions on Audio, Speech and Language Processing<i> , 2027.  (<span style="color: #FF0000">SCI一区Top</span>) [[Paper]()] [Code] 
 
-[4]  Qian Guo, Hao Li, Shuai Li, Gaohui Zuo, Zhihua Cui, **Xinyan Liang***. Beyond manual design: Evolving diffusion conditions with LLMs for incomplete multi-view clustering. In: <i>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)<i>, 2027. (<span style="color: #FF0000">CCF-A</span>)[[Paper])] [[Code]()] 
+[4]  Qian Guo, Hao Li, Shuai Li, Gaohui Zuo, Zhihua Cui, **Xinyan Liang***. Beyond manual design: Evolving diffusion conditions with LLMs for incomplete multi-view clustering. In: <i>Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI27)<i>, 2027. (<span style="color: #FF0000">CCF-A</span>)[[Paper])] [[Code](https://github.com/l1ber0/LDCE)] 
+
+[5] Qian Guo, Jiawei Guo, Yuhua Qian, Zhihua Cui, **Xinyan Liang***. Neural architecture search with LLM-discovered fusion operators for multimodal classification. In: <i>Proceedings of the 15th International Conference on Learning Representations (ICLR27)<i>, 2027. (<span style="color: #FF0000">CCF-A</span>)[[Paper]()] [[Code]()]
 
 ## 2026
 
