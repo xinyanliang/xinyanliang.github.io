@@ -46,7 +46,7 @@ author_profile: true
 
 [9] Li Lv, Qian Guo, Li Zhang, Liang Du, Bingbing Jiang, Lu Chen, **Xinyan Liang***. Uncertainty-guided view-strength-aware feature utilization for multi-view classification. In: <i>Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI-26)<i>, 2026,40(29):24198-24206. (<span style="color: #FF0000">CCF-A, Oral</span>)[[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/39599)] [[Code](https://github.com/lvli-rise/UVF)] 
 
-[10] Kaixiang Song (本科生), Ruihan Zhen (本科生), **Xinyan Liang***. From modality suppression to synergistic routing for balanced multimodal learning. In: <i>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM-26)<i>, 2026:9020-9028. <span style="color: #FF0000">CCF-A</span>[[Paper](https://dl.acm.org/doi/abs/10.1145/3767308.3836242)] [[Code]()]
+[10] Kaixiang Song, Ruihan Zhen, **Xinyan Liang***. From modality suppression to synergistic routing for balanced multimodal learning. In: <i>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM-26)<i>, 2026:9020-9028. <span style="color: #FF0000">CCF-A</span>[[Paper](https://dl.acm.org/doi/abs/10.1145/3767308.3836242)] [[Code]()]
 
 [11] Lu Chen, Chaofan Yang, Zeyu Wang, Yuwei Wang, **Xinyan Liang***, Yuhua Qian. Learning invariant grasping features via scene prototypes and structure priors in robotic manipulation. <i> IEEE Transactions on Automation Science and Engineering (IEEE TASE)</i>, 2026,23:3877-3888 (<span style="color: #FF0000">SCI二区</span>)  [[Paper](https://ieeexplore.ieee.org/document/11248938)] [Code]  
 
