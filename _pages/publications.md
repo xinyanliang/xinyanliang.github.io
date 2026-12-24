@@ -61,7 +61,7 @@ author_profile: true
 [16] Bingbing Jiang, Zhongli Wang, Jie Yang, Guang-Kui Xu, Wei Chen, Chenglong Zhang, **Xinyan Liang**, Peng Zhou, Weiguo Sheng, Weiping Ding. 	
 Self-enhanced density clustering for high dimension and low sample size data. In: <i>Proceedings of the 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD-26)<i>, 2026. (<span style="color: #FF0000">CCF-A, Oral</span>)[[Paper]()] 
 
-[17] Zikun Jin, Yuhua Qian, **Xinyan Liang**, Jiaqiang Zhang, Haijun Geng. Robust signal enhancement via fractional detail views and knowledge guided multi-view fusion. In: <i>Proceedings of the Forty-Third International Conference on Machine Learning (ICML-26)<i>, 2026,306:53972-53997. (<span style="color: #FF0000">CCF-A, 26.6%</span>)[[Paper](https://openreview.net/forum?id=iIWMjdBZ20)] [[Code]()]
+[17] Zikun Jin, Yuhua Qian, **Xinyan Liang**, Jiaqiang Zhang, Haijun Geng. Robust signal enhancement via fractional detail views and knowledge guided multi-view fusion. In: <i>Proceedings of the Forty-Third International Conference on Machine Learning (ICML-26)<i>, 2026,306:53972-53997. (<span style="color: #FF0000">CCF-A, 26.6%</span>)[[Paper](https://proceedings.mlr.press/v306/jin26g.html)] [[Code]()]
 
 [18] Tongzheng Zhao, Yangyang Wen, Yukai Shi, **Xinyan Liang**, Feijiang Li, Peng Zhou, Liang Du. Contractive anchor resolvent diffusion for incomplete multi-view clustering. In: <i>Proceedings of the Forty-Third International Conference on Machine Learning (ICML-26)<i>, 2026,306:162316-162342. (<span style="color: #FF0000">CCF-A, 26.6%</span>)[[Paper](https://openreview.net/forum?id=LJf4y2MbjU)] [[Code]()]
 
